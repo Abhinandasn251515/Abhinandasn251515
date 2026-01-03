@@ -1,0 +1,43 @@
+{
+  "name": "abhinandasn251515",
+  "version": "1.0.0",
+  "description": "👋 Hi, I’m Abhinandan<br><br>💻 Aspiring Developer | Tech Enthusiast | Lifelong Learner<br><br>I’m passionate about learning new technologies and building meaningful projects. I enjoy solving problems, exploring creative ideas, and continuously improving my skills in software development.<br><br>🚀 What I’m working on<br><br>Strengthening my programming fundamentals<br><br>Building small projects to improve real-world skills<br><br>Exploring open-source and collaborative development<br><br>🛠️ Skills & Interests<br><br>Programming & Problem Solving<br><br>Web & Software Development (learning phase)<br><br>Technology, Design & Creative Thinking<br><br>🌱 Currently Learning<br><br>Data Structures & Algorithms<br><br>Modern development tools and best practices<br><br>📫 Let’s Connect<br><br>GitHub: You’re already here! 😄<br><br>",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://x-access-token:ghs_XD7D35O8wA1jcp41yrzrRpxEQpTpkM0VNfZL@github.com/Abhinandasn251515/Abhinandasn251515.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Abhinandasn251515/Abhinandasn251515/issues"
+  },
+  "homepage": "https://github.com/Abhinandasn251515/Abhinandasn251515#readme",
+  "dependencies": {
+    "@stripe/react-stripe-js": "^5.4.1",
+    "@stripe/stripe-js": "^8.6.0",
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.23",
+    "firebase": "^12.7.0",
+    "firebase-admin": "^13.6.0",
+    "next": "^16.1.1",
+    "postcss": "^8.5.6",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-hook-form": "^7.69.0",
+    "stripe": "^20.1.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3"
+  }
+}
